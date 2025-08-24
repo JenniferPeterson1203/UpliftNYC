@@ -1,0 +1,56 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .challenge-container {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  .challenge-sidebar {
+    width: 320px;
+    background: #f7f3e9;
+    border-right: 2px solid #e0e0e0;
+    padding: 2rem 1.5rem;
+    box-sizing: border-box;
+    min-height: 100vh;
+  }
+  
+  .challenge-main {
+    flex: 1;
+    padding: 2rem;
+    background: #fff;
+  }
+  
+  #streak {
+    margin: 1.5rem 0;
+    font-size: 1.2rem;
+    color: #b8860b;
+  }
+  #today-prompt h4 {
+    margin-bottom: 0.5rem;
+  }
+
+  .journal-alert {
+    background: #fffbe6;
+    color: #b8860b;
+    border: 1.5px dashed #b8860b;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin-bottom: 1rem;
+    font-family: 'Segoe UI', 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    text-align: center;
+    transition: opacity 0.3s;
+    opacity: 1;
+    z-index: 10;
+    position: relative;
+  }
+  .journal-alert.d-none {
+    display: none;
+    opacity: 0;
+  }

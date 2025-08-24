@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favorite Quotes — UpliftNYC</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-light">
+  <!-- Navbar -->
+       <!-- Navbar -->
+       <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm mb-4">
+        <div class="container">
+          <a class="navbar-brand fw-bold display-4" style="font-size: 2.5rem;" href="index.html">UpliftNYC 💛</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+      
+
+      <!-- 30 DAY CHALLENGE-->
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="/challenges/30-day.html">30-Day Challenge</a>
+              </li>
+
+                    <!-- ABOUT PAGE -->
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+
+              <!-- ALL ENTRIES PAGE-->
+              <li class="nav-item">
+                <a class="nav-link" href="all-entries.html">All Entries</a>
+              </li>
+
+              <!-- FAVORITES PAGE -->
+              <li class="nav-item">
+                <a class="nav-link" href="favorites.html">Favorite Quotes</a>
+              </li>
+
+              <!-- FIND A THERAPIST -->
+              <li class="nav-item">
+                <a class="nav-link" href="https://www.nycteenspace.com/" target="_blank" rel="noopener">Find a Therapist</a>
+              </li>
+              <!-- DARK MODE BUTTON -->
+              <li class="nav-item d-flex align-items-center">
+                <button id="dark-mode-toggle" class="btn btn-sm btn-outline-secondary ms-2" title="Toggle dark mode" style="border-radius:50%;padding:4px 8px;">
+                  <span id="dark-mode-icon" style="font-size:1.2rem;">🌙</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+  <div class="container py-5">
+    <h1 class="text-center mb-4">My Favorite Quotes</h1>
+    
+ 
+
+    <div class="text-center mb-4">
+      <a href="index.html" class="btn btn-secondary">← Back to Main</a>
+    </div>
+    
+    <h3>Your Saved Quotes</h3>
+    <div id="favorites-list" class="row"></div>
+
+
+       <!-- Add Custom Quote Form -->
+       <div class="row justify-content-center mb-5">
+        <div class="col-md-8">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Add Your Own Quote</h5>
+              <form id="add-quote-form">
+                <div class="mb-3">
+                  <label for="custom-quote" class="form-label">Quote Text:</label>
+                  <textarea id="custom-quote" class="form-control" rows="3" placeholder="Enter your favorite quote here..." required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="custom-author" class="form-label">Author:</label>
+                  <input type="text" id="custom-author" class="form-control" placeholder="Who said this quote?" required>
+                </div>
+                <div class="text-center">
+                  <button type="submit" class="btn btn-primary">Add to Favorites</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+
+   <script src="darkmode.js"></script>
+   <script src="favorites.js"></script>
+</body>
+</html>

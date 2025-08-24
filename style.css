@@ -1,0 +1,191 @@
+body {
+    position: relative;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('https://res.cloudinary.com/dluexpyt4/image/upload/v1752243752/jay-castor-7AcMUSYRZpU-unsplash_wmmfie.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+  }
+
+/* BILLBOARD STYLING */
+.billboard-container {
+  width: 100%;
+  overflow: hidden;
+  height: 2.5em;
+  position: relative;
+  background: rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+.billboard-text {
+  white-space: nowrap;
+  display: inline-block;
+  position: absolute;
+  left: 100%;
+  font-size: 1.2rem;
+  color: #222;
+  font-weight: bold;
+  animation: scroll-billboard 18s linear infinite;
+}
+body.dark-mode .billboard-container {
+  background: rgba(0,0,0,0.5);
+}
+body.dark-mode .billboard-text {
+  color: #f1f1f1;
+}
+@keyframes scroll-billboard {
+  0% { left: 100%; }
+  100% { left: -100%; }
+}
+
+
+
+  .mood-btn {
+    font-size: 1.8rem;
+    border-radius: 50%;
+    padding: 10px 15px;
+  }
+
+  #resource-section a {
+    text-decoration: underline;
+  }
+  
+  
+  #input-color{
+    background-color: rgb(211, 196, 207)
+  }
+
+  #history-list .list-group-item {
+    background-color: rgb(211, 196, 207) !important;
+  }
+  
+  .container {
+    background: rgba(255,255,255,0.5); /* semi-transparent white */
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    opacity: 0.95;
+  }
+
+  .container{
+    background-color: (211, 196, 207)
+  }
+
+body.dark-mode {
+  background-color: #181a1b !important;
+  color: #f1f1f1;
+}
+body.dark-mode .container {
+  background: rgba(30, 30, 30, 0.7) !important;
+  color: #f1f1f1;
+}
+body.dark-mode .card {
+  background-color: #23272b !important;
+  color: #f1f1f1;
+}
+body.dark-mode .navbar {
+  background-color: #23272b !important;
+  color: #f1f1f1;
+}
+body.dark-mode .list-group-item {
+  background-color: #23272b !important;
+  color: #f1f1f1;
+}
+body.dark-mode .btn, body.dark-mode .btn-primary, body.dark-mode .btn-outline-primary, body.dark-mode .btn-danger, body.dark-mode .btn-secondary {
+  background-color: #343a40 !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+}
+body.dark-mode #input-color, body.dark-mode #history-list .list-group-item {
+  background-color: #23272b !important;
+  color: #f1f1f1;
+}
+
+.billboard-container.glow-bg {
+  box-shadow: 0 0 10px rgba(255,255,255,0.3),
+              0 0 20px rgba(255,255,255,0.2);
+  transition: box-shadow 0.5s ease;
+}
+
+
+.input-color {
+  background: repeating-linear-gradient(
+    to bottom,
+    #fff,
+    #fff 28px,
+    #e0e0e0 29px,
+    #fff 30px
+  );
+  border: 1px solid #b0b0b0;
+  border-radius: 8px;
+  font-family: 'Segoe UI', 'Courier New', Courier, monospace;
+  font-size: 1.1rem;
+  line-height: 30px;
+  padding: 16px 20px 16px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  position: relative;
+  resize: vertical;
+}
+
+/* Add a blue margin line on the left */
+.input-color::before {
+  content: "";
+  position: absolute;
+  left: 28px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #6ab7ff;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.btn, .nav-link, button, a {
+  transition: box-shadow 0.2s, transform 0.2s, background 0.2s, color 0.2s;
+  cursor: pointer;
+}
+
+.btn:hover, .nav-link:hover, button:hover, a:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  transform: scale(1.04);
+  filter: brightness(1.08);
+  text-decoration: underline;
+}
+
+.btn:hover, .nav-link:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  transform: scale(1.04);
+  filter: brightness(1.08);
+}
+
+/* ALERT */
+.journal-alert {
+  background: #fffbe6;
+  color: #b8860b;
+  border: 1.5px dashed #b8860b;
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin-bottom: 1rem;
+  font-family: 'Segoe UI', 'Courier New', Courier, monospace;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  text-align: center;
+  transition: opacity 0.3s;
+  opacity: 1;
+  z-index: 10;
+  position: relative;
+}
+.journal-alert.d-none {
+  display: none;
+  opacity: 0;
+}
+
+a.nav-link[href*="30day.html"], a.nav-link[href*="30-day.html"] {
+  color: #b8860b !important;
+  font-weight: bold;
+}
+a.nav-link[href*="30day.html"]:hover, a.nav-link[href*="30-day.html"]:hover {
+  color: #ffd700 !important;
+  text-decoration: underline;
+}
